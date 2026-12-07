@@ -1,155 +1,107 @@
-<!-- HETOFOLIO / GitHub edition -->
-<table>
-<tr>
-<td width="68%" valign="middle">
-<a href="https://solankihetal-coder.github.io/hetofolio/"><img src="assets/hetofolio-hero.png" width="100%" alt="Hetal — Ideas are easy. Execution’s the flex. Product designer and creative explorer." /></a>
-</td>
-<td width="32%" align="center" valign="middle">
-<a href="https://solankihetal-coder.github.io/hetofolio/"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/profile/looking-portrait.webp" width="100%" alt="Hetal shading her eyes in the sun" /></a><br />
-<sub>IN MY ‘LOOKING’ ERA</sub><br />
-<b>Looking for <i>good projects.</i></b><br />
-<sub>Design + Build ✳</sub>
-</td>
-</tr>
-</table>
+<div align="center">
 
-Hi, I’m **Hetal Solanki.** Product designer. Professional overthinker of things people tap, scroll, and use. Based in Mumbai, India; open to product design opportunities and creative collaborations.
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:17251E,100:438B62&amp;height=190&amp;section=header&amp;text=Hey%2C%20I%27m%20Hetal.&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=Product%20Designer%20%26%20Digital%20Creative&amp;descSize=16&amp;descAlignY=63" alt="Hey, I'm Hetal. Product Designer and Digital Creative" width="100%" />
 
-<p align="center">
-  <a href="https://solankihetal-coder.github.io/hetofolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-286b38?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/hetal-solanki22"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-222222?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://www.behance.net/hetalsolanki11"><img alt="Behance" src="https://img.shields.io/badge/Behance-222222?style=for-the-badge&amp;logo=behance&amp;logoColor=white" /></a>
-  <a href="https://www.figma.com/@hetalsolanki"><img alt="Figma" src="https://img.shields.io/badge/Figma-222222?style=for-the-badge&amp;logo=figma&amp;logoColor=white" /></a>
-  <a href="https://dribbble.com/hetaljsolanki01"><img alt="Dribbble" src="https://img.shields.io/badge/Dribbble-222222?style=for-the-badge&amp;logo=dribbble&amp;logoColor=white" /></a>
-</p>
+# Ideas are easy. Execution's the flex. ✳
 
-<p align="center"><sub>UI/UX DESIGN &nbsp; ✳ &nbsp; WEB DESIGN &nbsp; ✳ &nbsp; BRAND IDENTITY &nbsp; ✳ &nbsp; VISUAL DESIGN</sub></p>
+**Product Designer · UX/UI Designer · Creative Explorer**
+
+Design is my primary language. Code is another way to bring my ideas to life.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-438B62?style=for-the-badge&logo=googlechrome&logoColor=white)](https://solankihetal-coder.github.io/hetofolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-17251E?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/hetal-solanki22)
+[![Behance](https://img.shields.io/badge/Behance-17251E?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/hetalsolanki11)
+[![Figma](https://img.shields.io/badge/Figma-17251E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/@hetalsolanki)
+[![Dribbble](https://img.shields.io/badge/Dribbble-17251E?style=for-the-badge&logo=dribbble&logoColor=white)](https://dribbble.com/hetaljsolanki01)
+
+</div>
 
 ---
 
-<sub>( GOOD DESIGN STARTS WITH GOOD QUESTIONS )</sub>
+## 01 — A little about me
 
-## Selected work. *Thought through.*
+Hi, I'm Hetal Solanki, a product designer based in Mumbai, India. I enjoy turning everyday problems into thoughtful digital experiences through research, design and creative experimentation.
 
-A few problems I’ve explored, decisions I’ve made and experiences I’ve designed.
+I like understanding the **why** before designing the **what**. My work brings together usability, visual storytelling, interaction design and a curiosity about how things are built.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.behance.net/gallery/259090455/DhobiGhat-Laundry-Mobile-App"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/dhobighat-promo.webp" width="100%" alt="DhobiGhat project preview" /></a><br />
-<sub>UX research · Product design · Branding</sub><br />
-<h3>DhobiGhat</h3>
-Less laundry hassle for students and shared-space residents.<br /><br />
-<a href="https://www.behance.net/gallery/259090455/DhobiGhat-Laundry-Mobile-App"><b>View case study ↗</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.behance.net/gallery/246742015/Swachhta-App-Case-study"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/swachhta-civic-branding-1100.webp" width="100%" alt="Swachhata App project preview" /></a><br />
-<sub>UX research · UI/UX · Figma</sub><br />
-<h3>Swachhata App</h3>
-Making civic complaints easier to report, track and understand.<br /><br />
-<a href="https://www.behance.net/gallery/246742015/Swachhta-App-Case-study"><b>View case study ↗</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://solankihetal-coder.github.io/hetofolio/pages/projects/play-scape-shippers.html"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/playscape-logistics-workspace-1100.webp" width="100%" alt="Play Scape Shippers project preview" /></a><br />
-<sub>Web design · Business</sub><br />
-<h3>Play Scape Shippers</h3>
-A clearer digital presence for a logistics and export business.<br /><br />
-<a href="https://solankihetal-coder.github.io/hetofolio/pages/projects/play-scape-shippers.html"><b>View case study ↗</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://solankihetal-coder.github.io/hetofolio/pages/projects/smart-e-commerce.html"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/savvyshopper-brand-identity-1100.webp" width="100%" alt="SavvyShopper project preview" /></a><br />
-<sub>UI/UX · Systems analysis</sub><br />
-<h3>SavvyShopper</h3>
-Simplifying the shopping journey for herbal and Ayurvedic products.<br /><br />
-<a href="https://solankihetal-coder.github.io/hetofolio/pages/projects/smart-e-commerce.html"><b>View case study ↗</b></a>
-</td>
-</tr>
-</table>
+- ✳ Designing user-centred digital experiences, from research to interactive prototypes.
+- ✳ Exploring creative frontend interactions and AI-assisted development.
+- ✳ Learning more about product strategy, accessibility and design systems.
+- ✳ Open to product design opportunities, freelance projects and creative collaborations.
 
-[Explore Hetofolio ↗](https://solankihetal-coder.github.io/hetofolio/) · [Portfolio source code ↗](https://github.com/solankihetal-coder/hetofolio)
+## 02 — My creative toolkit
 
-<sub>( PRETTY THINGS, NO ESSAY )</sub>
+**Design & research**
 
-## Not everything needs *a case study.*
+![Figma](https://img.shields.io/badge/Figma-17251E?style=flat-square&logo=figma&logoColor=white)
+![FigJam](https://img.shields.io/badge/FigJam-17251E?style=flat-square&logo=figma&logoColor=white)
+![UX Research](https://img.shields.io/badge/UX_Research-438B62?style=flat-square)
+![Interaction Design](https://img.shields.io/badge/Interaction_Design-438B62?style=flat-square)
+![Design Systems](https://img.shields.io/badge/Design_Systems-438B62?style=flat-square)
+![Prototyping](https://img.shields.io/badge/Prototyping-438B62?style=flat-square)
+![Visual Design](https://img.shields.io/badge/Visual_Design-438B62?style=flat-square)
+![Information Architecture](https://img.shields.io/badge/Information_Architecture-438B62?style=flat-square)
 
-Brand identities, visual experiments and other things I make along the way. [Explore my visual gallery ↗](https://solankihetal-coder.github.io/hetofolio/pages/gallery.html)
+**Development & creative exploration**
 
----
+![HTML5](https://img.shields.io/badge/HTML5-17251E?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-17251E?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-17251E?style=flat-square&logo=javascript&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-17251E?style=flat-square&logo=github&logoColor=white)
+![AI Assisted Development](https://img.shields.io/badge/AI--assisted_Development-438B62?style=flat-square)
 
-<sub>( CURIOSITY IS THE BRIEF )</sub>
+## 03 — Selected work
 
-## The playground.
+| Project | What it's about | Explore |
+| :--- | :--- | :--- |
+| **Hetofolio** | My interactive design portfolio — a little personality, a lot of experimentation. | [Live site](https://solankihetal-coder.github.io/hetofolio/) · [Repository](https://github.com/solankihetal-coder/hetofolio) |
+| **DhobiGhat** | A laundry-service app concept designed around everyday frustrations of hostel and PG residents. | [Case study](https://www.behance.net/gallery/259090455/DhobiGhat-Laundry-Mobile-App) |
+| **SavvyShopper** | A product design project exploring the online shopping experience. | [Repository](https://github.com/solankihetal-coder/savvyshopper) |
+| **Playscape Shippers** | Business website design, UX writing and AI-assisted frontend development. | [Website](https://www.playscapeshippers.info/) |
 
-Little experiments where design meets code. Not everything needs to be serious.
+## 04 — The playground
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://solankihetal-coder.github.io/Retro-Calculator/calculator.html"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/calculator/retro-calculator-banner.png" width="100%" alt="Retro Calculator preview" /></a><br />
-<b>Retro Calculator</b><br />
-<sub>A little nostalgia, a lot of buttons.</sub><br /><br />
-<a href="https://solankihetal-coder.github.io/Retro-Calculator/calculator.html">Try it ↗</a> · <a href="https://github.com/solankihetal-coder/Retro-Calculator">Code</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://solankihetal-coder.github.io/Square-Cube-Square-Root/"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/calculator/kuromi-chaos-calculator-banner.png" width="100%" alt="Chaos Calculator preview" /></a><br />
-<b>Chaos Calculator</b><br />
-<sub>Math, but make it cute.</sub><br /><br />
-<a href="https://solankihetal-coder.github.io/Square-Cube-Square-Root/">Try it ↗</a> · <a href="https://github.com/solankihetal-coder/Square-Cube-Square-Root">Code</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://solankihetal-coder.github.io/Table-Generator/"><img src="https://solankihetal-coder.github.io/hetofolio/assets/images/projects/table-generator-playground-banner.png" width="100%" alt="Table Generator preview" /></a><br />
-<b>Table Generator</b><br />
-<sub>Because curiosity multiplies.</sub><br /><br />
-<a href="https://solankihetal-coder.github.io/Table-Generator/">Try it ↗</a> · <a href="https://github.com/solankihetal-coder/Table-Generator">Code</a>
-</td>
-</tr>
-</table>
+Not everything needs to be a serious product. Sometimes, curiosity is the brief.
 
-[Visit the playground ↗](https://solankihetal-coder.github.io/hetofolio/pages/projects/playground.html)
+| Experiment | Repository |
+| :--- | :--- |
+| Retro Calculator — a nostalgic take on an everyday tool. | [Explore](https://github.com/solankihetal-coder/Retro-Calculator) |
+| Square, Cube & Square Root — a playful mathematical utility. | [Explore](https://github.com/solankihetal-coder/Square-Cube-Square-Root) |
+| Table Generator — a simple interactive utility. | [Explore](https://github.com/solankihetal-coder/Table-Generator) |
+
+## 05 — Currently exploring
+
+- Product thinking and the relationship between user needs and business goals.
+- Accessible, scalable and consistent design systems.
+- Micro-interactions, creative coding and playful web experiences.
+- AI as a creative collaborator in design and development.
+
+## 06 — A little GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=solankihetal-coder&amp;show_icons=true&amp;hide_border=true&amp;bg_color=17251E&amp;title_color=B0D3B6&amp;text_color=FFFFFF&amp;icon_color=B0D3B6" alt="Hetal's GitHub statistics" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=solankihetal-coder&amp;hide_border=true&amp;background=17251E&amp;ring=B0D3B6&amp;fire=B0D3B6&amp;currStreakLabel=B0D3B6&amp;sideLabels=FFFFFF&amp;dates=B0D3B6&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="Hetal's GitHub contribution streak" width="48%" />
+
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=solankihetal-coder&bg_color=17251e&color=b0d3b6&line=80ba91&point=ffffff&area=true&hide_border=true)](https://github.com/solankihetal-coder)
+
+</div>
 
 ---
 
-<sub>( WHAT GOES ON BEHIND THE PIXELS )</sub>
+<div align="center">
 
-## My creative toolkit.
+## Let's make something meaningful. ✳
 
-**Design & research** — UX research · Information architecture · Interaction design · Design systems · Wireframing · Prototyping · Visual design
+Have an interesting problem, an unusual idea or a project worth overthinking?
+I'd love to hear about it.
 
-**Development & exploration** — HTML · CSS · JavaScript · GitHub · AI-assisted development
+[**Explore my portfolio ↗**](https://solankihetal-coder.github.io/hetofolio/) · [**Connect on LinkedIn ↗**](https://www.linkedin.com/in/hetal-solanki22)
 
-<p>
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-286b38?style=flat-square&amp;logo=figma&amp;logoColor=white" />
-  <img alt="FigJam" src="https://img.shields.io/badge/FigJam-286b38?style=flat-square&amp;logo=figma&amp;logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-286b38?style=flat-square&amp;logo=html5&amp;logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-286b38?style=flat-square&amp;logo=css3&amp;logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-286b38?style=flat-square&amp;logo=javascript&amp;logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-286b38?style=flat-square&amp;logo=github&amp;logoColor=white" />
-</p>
+![Profile views](https://komarev.com/ghpvc/?username=solankihetal-coder&label=Profile%20views&color=438b62&style=flat-square)
 
-**Currently exploring:** Product strategy, accessible design systems, playful micro-interactions and AI-powered design workflows.
+*Always curious. Always creating.*
 
-**Beyond the design:** Fashion, sketching, poetry and music. Different forms of the same curiosity. [A little more about me ↗](https://solankihetal-coder.github.io/hetofolio/#about)
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:17251E,100:438B62&amp;height=100&amp;section=footer" width="100%" alt="" />
 
----
-
-<sub>( THE WORK IN PROGRESS )</sub>
-
-## A little GitHub activity.
-
-<p align="center">
-  <a href="https://github.com/solankihetal-coder?tab=overview#contributions-calendar"><img src="https://streak-stats.demolab.com/?user=solankihetal-coder&amp;hide_border=true&amp;background=17251E&amp;ring=B0D3B6&amp;fire=B0D3B6&amp;currStreakNum=FFFFFF&amp;currStreakLabel=B0D3B6&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=B0D3B6" alt="GitHub contribution streak" /></a>
-</p>
-
-<p align="center"><a href="https://github.com/solankihetal-coder?tab=overview#contributions-calendar">View my contribution history on GitHub ↗</a></p>
-
----
-
-<p align="center"><a href="https://solankihetal-coder.github.io/hetofolio/#contact"><img src="assets/hetofolio-footer.png" width="100%" alt="Still curious? Good. So am I." /></a></p>
-
-Have an interesting problem, an unusual idea or a project worth overthinking? I’d love to hear about it.
-
-<p align="center"><b><a href="https://solankihetal-coder.github.io/hetofolio/">Explore my portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hetal-solanki22">Connect on LinkedIn ↗</a> &nbsp; · &nbsp; <a href="mailto:hetaljsolanki01@gmail.com">Say hello ↗</a></b></p>
-
-<p align="center"><sub>THINK. DESIGN. TEST. REPEAT. ✳</sub></p>
+</div>
